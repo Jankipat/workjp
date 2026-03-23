@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #D4A843;
+  --color-primary-dark: #B8922E;
+  --color-secondary: #3E2723;
+  --color-cream: #FFF8E7;
+  --color-tan: #C4956A;
+  --color-background: #FFF8E7;
+  --color-foreground: #3E2723;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Playfair Display", serif;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-secondary);
+  font-family: var(--font-sans);
+}
+
+/* Custom scrollbar for chat */
+.chat-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.chat-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.chat-scroll::-webkit-scrollbar-thumb {
+  background: var(--color-tan);
+  border-radius: 3px;
+}
