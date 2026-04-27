@@ -1,0 +1,13 @@
+streamlit==1.39.0
+opencv-python-headless==4.10.0.84
+numpy==1.26.4
+Pillow==10.4.0
+pandas==2.2.3
+bcrypt==4.2.0
+qrcode[pil]==7.4.2
+SpeechRecognition==3.10.4
+librosa==0.10.2.post1
+scikit-learn==1.5.2
+streamlit-webrtc==0.47.9
+av==12.3.0
+python-dotenv==1.0.1

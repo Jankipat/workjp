@@ -45,3 +45,14 @@ prisma/dev.db-journal
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# streamlit app data
+streamlit_app/attendance.db
+streamlit_app/attendance.db-journal
